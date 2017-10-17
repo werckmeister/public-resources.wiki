@@ -23,7 +23,7 @@ that the app may return to the settings it had prior to closing the app. This in
 device using any form of transmission.
 
 The only situation we may get access to your PII is when you personally decide to email us your feedback or to provide us with a bug report.
-The PII we may get from you in that situation are strictly limited to your name, email address and your survey response only.
+The PII we may get from you in that situation are strictly limited to your name, email address and your survey response.
 
 In above situation, your PII will only be used for contacting you and improving our services.
 We will never use such information (e.g. your name and email address) for any other purposes, such as to further market our products,
@@ -31,4 +31,4 @@ or to disclose your personal information to a third party for commercial gains.
 
 It should be noted that whether or not to send us your feedback or bug report is a completely voluntary initiative upon your own decision.
 If you have concern about your PII being misused, or if you want further information about our privacy policy and what it means,
-please feel free to email us at martijnwe@gmail.com, we will endeavor to provide clear answers to your questions in a timely manner.
+please feel free to email us at werckmeisteriv@gmail.com, we will endeavor to provide clear answers to your questions in a timely manner.
